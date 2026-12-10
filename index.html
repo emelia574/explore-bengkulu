@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Bengkulu | Wisata Bengkulu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="#home" class="logo">
+                Explore<span>Bengkulu.</span>
+            </a>
+
+            <nav>
+                <a href="#home">Beranda</a>
+                <a href="#wisata">Destinasi</a>
+                <a href="#tentang">Tentang</a>
+            </nav>
+
+            <a href="#wisata" class="nav-button">
+                Jelajahi Wisata
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <p class="hero-label">
+                SELAMAT DATANG DI BENGKULU
+            </p>
+
+            <h1>
+                Temukan Keindahan<br>
+                <span>Bumi Rafflesia</span>
+            </h1>
+
+            <p class="hero-description">
+                Jelajahi pesona alam, wisata sejarah, dan keindahan
+                budaya yang menakjubkan di Provinsi Bengkulu.
+            </p>
+
+            <a href="#wisata" class="primary-button">
+                Mulai Jelajahi →
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <div class="container intro-content">
+
+            <div>
+                <p class="section-label">PESONA BENGKULU</p>
+
+                <h2>
+                    Perjalanan indah<br>
+                    dimulai dari sini.
+                </h2>
+            </div>
+
+            <p class="intro-text">
+                Bengkulu memiliki berbagai destinasi menarik,
+                mulai dari pantai yang indah, danau yang
+                menenangkan, hingga bangunan bersejarah yang
+                menyimpan cerita masa lalu.
+
+                Temukan tempat favoritmu bersama Explore Bengkulu.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINASI WISATA -->
+    <section class="destinations" id="wisata">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-label">DESTINASI PILIHAN</p>
+
+                <h2>Jelajahi Tempat Wisata</h2>
+
+                <p>
+                    Temukan tempat menarik untuk perjalananmu.
+                </p>
+
+            </div>
+
+
+            <!-- PENCARIAN DAN FILTER -->
+            <div class="search-area">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Cari nama tempat wisata..."
+                >
+
+                <select id="categoryFilter">
+
+                    <option value="semua">
+                        Semua Kategori
+                    </option>
+
+                    <option value="pantai">
+                        Pantai
+                    </option>
+
+                    <option value="sejarah">
+                        Sejarah
+                    </option>
+
+                    <option value="alam">
+                        Alam
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- KARTU DESTINASI -->
+            <div class="destination-grid" id="destinationGrid">
+
+
+                <!-- PANTAI PANJANG -->
+                <article class="destination-card"
+                    data-category="pantai">
+
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Pantai_Panjang_Bengkulu.jpg"
+                        alt="Pantai Panjang Bengkulu"
+                        loading="lazy"
+                    >
+
+                    <div class="card-content">
+
+                        <span class="category">PANTAI</span>
+
+                        <h3>Pantai Panjang</h3>
+
+                        <p>
+                            Pantai dengan garis pesisir yang luas,
+                            pasir pantai, dan pemandangan laut
+                            yang indah.
+                        </p>
+
+                        <button class="detail-button"
+                            onclick="showDetail('Pantai Panjang', 'Pantai Panjang merupakan salah satu destinasi wisata populer di Kota Bengkulu. Pantai ini dikenal dengan garis pantainya yang panjang dan pemandangan Samudra Hindia.')">
+
+                            Lihat Detail →
+
+                        </button>
+
+                        <a class="photo-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Pantai_Panjang_Bengkulu.jpg"
+                           target="_blank"
+                           rel="noopener">
+
+                            Kredit foto: sbamueller
+
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- BENTENG MARLBOROUGH -->
+                <article class="destination-card"
+                    data-category="sejarah">
+
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Benteng_Marlborough_Bengkulu.jpg"
+                        alt="Benteng Marlborough Bengkulu"
+                        loading="lazy"
+                    >
+
+                    <div class="card-content">
+
+                        <span class="category">SEJARAH</span>
+
+                        <h3>Benteng Marlborough</h3>
+
+                        <p>
+                            Benteng peninggalan Inggris yang
+                            menjadi salah satu ikon sejarah
+                            Kota Bengkulu.
+                        </p>
+
+                        <button class="detail-button"
+                            onclick="showDetail('Benteng Marlborough', 'Benteng Marlborough merupakan benteng peninggalan Inggris yang berada di Kota Bengkulu. Benteng ini dibangun pada abad ke-18 dan menjadi salah satu peninggalan sejarah penting di Bengkulu.')">
+
+                            Lihat Detail →
+
+                        </button>
+
+                        <a class="photo-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Benteng_Marlborough_Bengkulu.jpg"
+                           target="_blank"
+                           rel="noopener">
+
+                            Kredit foto: Adhmi
+
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- DANAU DENDAM TAK SUDAH -->
+                <article class="destination-card"
+                    data-category="alam">
+
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Danau_Dendam_Tak_Sudah.JPG"
+                        alt="Danau Dendam Tak Sudah Bengkulu"
+                        loading="lazy"
+                    >
+
+                    <div class="card-content">
+
+                        <span class="category">ALAM</span>
+
+                        <h3>Danau Dendam Tak Sudah</h3>
+
+                        <p>
+                            Danau dengan suasana alam yang asri
+                            dan pemandangan yang menenangkan.
+                        </p>
+
+                        <button class="detail-button"
+                            onclick="showDetail('Danau Dendam Tak Sudah', 'Danau Dendam Tak Sudah merupakan kawasan wisata alam di Provinsi Bengkulu. Tempat ini memiliki pemandangan danau dan lingkungan hijau yang menarik untuk dikunjungi.')">
+
+                            Lihat Detail →
+
+                        </button>
+
+                        <a class="photo-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Danau_Dendam_Tak_Sudah.JPG"
+                           target="_blank"
+                           rel="noopener">
+
+                            Kredit foto: Sabjan Badio
+
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- RUMAH PENGASINGAN BUNG KARNO -->
+                <article class="destination-card"
+                    data-category="sejarah">
+
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah_Pengasingan_Bung_Karno_di_Kota_Bengkulu.jpg"
+                        alt="Rumah Pengasingan Bung Karno Bengkulu"
+                        loading="lazy"
+                    >
+
+                    <div class="card-content">
+
+                        <span class="category">SEJARAH</span>
+
+                        <h3>Rumah Pengasingan Bung Karno</h3>
+
+                        <p>
+                            Bangunan bersejarah tempat Bung Karno
+                            menjalani masa pengasingan di Bengkulu.
+                        </p>
+
+                        <button class="detail-button"
+                            onclick="showDetail('Rumah Pengasingan Bung Karno', 'Rumah Pengasingan Bung Karno merupakan situs sejarah di Kota Bengkulu. Rumah ini menjadi tempat tinggal Soekarno selama masa pengasingannya di Bengkulu pada tahun 1938 hingga 1942.')">
+
+                            Lihat Detail →
+
+                        </button>
+
+                        <a class="photo-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Rumah_Pengasingan_Bung_Karno_di_Kota_Bengkulu.jpg"
+                           target="_blank"
+                           rel="noopener">
+
+                            Kredit foto: Azizadisuryo
+
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                Destinasi wisata tidak ditemukan.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+
+        <div class="container about-content">
+
+            <div>
+
+                <p class="section-label">
+                    TENTANG KAMI
+                </p>
+
+                <h2>
+                    Kenali Bengkulu,<br>
+                    Cintai Keindahannya.
+                </h2>
+
+            </div>
+
+            <p>
+                Explore Bengkulu adalah website informasi wisata
+                yang dibuat untuk memperkenalkan berbagai destinasi
+                menarik di Provinsi Bengkulu.
+
+                Melalui website ini, pengunjung dapat menemukan
+                informasi wisata berdasarkan kategori dan mencari
+                destinasi yang ingin dikunjungi.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- KREDIT SUMBER FOTO -->
+    <section class="credits">
+
+        <div class="container">
+
+            <h3>Sumber Foto</h3>
+
+            <p>
+                Foto destinasi diperoleh dari Wikimedia Commons.
+                Setiap foto memiliki pemilik dan ketentuan lisensi
+                masing-masing. Silakan kunjungi tautan kredit pada
+                setiap kartu untuk melihat informasi lengkap.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                Explore<span>Bengkulu.</span>
+            </a>
+
+            <p>
+                Jelajahi keindahan Bengkulu bersama kami.
+            </p>
+
+            <p class="copyright">
+                © 2026 Explore Bengkulu. Dibuat untuk tugas UAS.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- MODAL DETAIL -->
+    <div class="modal" id="detailModal">
+
+        <div class="modal-content">
+
+            <button class="close-button"
+                onclick="closeDetail()">
+                ×
+            </button>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <button class="primary-button"
+                onclick="closeDetail()">
+
+                Tutup
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

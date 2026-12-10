@@ -1,0 +1,535 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #26352f;
+    background: #fff;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,.05);
+}
+
+.nav-content {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: #173f32;
+}
+
+.logo span {
+    color: #d49a45;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d49a45;
+}
+
+.nav-button {
+    background: #174b39;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-button:hover {
+    background: #d49a45;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    background:
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Pantai_Panjang_Bengkulu.jpg')
+        center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8,34,27,.88),
+        rgba(8,34,27,.25)
+    );
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-label {
+    color: #edc47e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px,6vw,68px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #edc47e;
+}
+
+.hero-description {
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e3e9e5;
+    margin-bottom: 32px;
+}
+
+.primary-button {
+    display: inline-block;
+    border: none;
+    background: #d49a45;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.primary-button:hover {
+    background: #b77a2c;
+    transform: translateY(-3px);
+}
+
+/* INTRO */
+
+.intro {
+    padding: 90px 0;
+    background: #f8f9f5;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.section-label {
+    color: #b78037;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.intro h2,
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.3;
+    color: #174b39;
+}
+
+.intro-text {
+    color: #68756d;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* DESTINASI */
+
+.destinations {
+    padding: 90px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #174b39;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #7c8780;
+    font-size: 14px;
+}
+
+/* SEARCH */
+
+.search-area {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.search-area input,
+.search-area select {
+    padding: 15px;
+    border: 1px solid #dce4dd;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.search-area input {
+    flex: 1;
+}
+
+.search-area input:focus,
+.search-area select:focus {
+    border-color: #174b39;
+}
+
+/* KARTU WISATA */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #edf0ec;
+    transition: .3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.09);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    background: #edf3ee;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.category {
+    display: inline-block;
+    color: #a87832;
+    background: #faf1e2;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 13px;
+}
+
+.card-content h3 {
+    color: #174b39;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #7c8780;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.detail-button {
+    display: block;
+    margin-top: 17px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #b78037;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.detail-button:hover {
+    color: #174b39;
+}
+
+.photo-credit {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 10px;
+    color: #8b948d;
+    text-decoration: underline;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+}
+
+/* TENTANG */
+
+.about {
+    padding: 90px 0;
+    background: #edf3ee;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-content > p {
+    color: #68756d;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* KREDIT FOTO */
+
+.credits {
+    padding: 35px 0;
+    background: #f8f9f5;
+}
+
+.credits h3 {
+    color: #174b39;
+    margin-bottom: 10px;
+}
+
+.credits p {
+    color: #68756d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #12382c;
+    color: white;
+    padding: 45px 0;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content .logo {
+    color: white;
+}
+
+.footer-content > p {
+    margin-top: 12px;
+    color: #c5d2ca;
+    font-size: 13px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.15);
+    padding-top: 20px;
+    margin-top: 25px !important;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.65);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.modal-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: #174b39;
+    margin-bottom: 20px;
+    padding-right: 15px;
+}
+
+.modal-content p {
+    color: #68756d;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.close-button {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #777;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .intro-content,
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .nav-content {
+        padding: 18px 0;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        order: 3;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        font-size: 11px;
+        padding: 10px 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .intro,
+    .destinations,
+    .about {
+        padding: 60px 0;
+    }
+
+    .intro h2,
+    .about h2,
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+    .search-area input,
+    .search-area select {
+        width: 100%;
+    }
+
+    .modal-content {
+        padding: 30px 22px;
+    }
+}
